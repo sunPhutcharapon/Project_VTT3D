@@ -19,10 +19,10 @@
 
 | ระดับ | สิ่งที่ทดสอบ | ช่วงเวลา | เครื่องมือ / ผู้รับผิดชอบ |
 |---|---|---|---|
-| Component (unit) | Dice, โบนัส, advantage/disadvantage, damage, HP และ LOS (TC-01–04, 08, 10) | เดือน 2–3: ต้นแบบ | Unity Test Framework หรือชุดทดสอบโมดูล, test vectors / พัชรพล |
-| Integration | Rules Engine + LOS + Character Sheet; Client–Server, WebSocket และสถานะห้อง (TC-05, 11) | เดือน 4–7 | ชุดทดสอบ integration, WebSocket clients อย่างน้อย 2 เครื่อง, timestamp log / พัชรพล |
-| System | Scene Authoring, gameplay, FPS, เวลา LOS และการซิงค์ (TC-06–08, 10–11) | เดือน 8–10 | Unity Profiler, timestamps, Ground Truth / พัชรพล |
-| Acceptance (UAT) | ทดลองเล่นเทียบแบบเดิม วัดเวลา/เทิร์น การหยุดค้นกติกา ความถี่สื่อสาร และแบบสอบถาม (TC-09, 12) | เดือน 8–10 | แบบสังเกต แบบสอบถาม 5 ระดับ ตัวจับเวลา / พัชรพลและผู้ทดลองเล่น |
+| Component (unit) | Dice, โบนัส, advantage/disadvantage, damage, HP และ LOS (TC-01–04, 08, 10) | Sprint 1–2 (ธ.ค.–ม.ค.) | Unity Test Framework หรือชุดทดสอบโมดูล, test vectors / พัชรพล |
+| Integration | Rules Engine + LOS + Character Sheet; Client–Server, WebSocket และสถานะห้อง (TC-05, 11) | Sprint 2–3 (ม.ค.–ก.พ.) | ชุดทดสอบ integration, WebSocket clients อย่างน้อย 2 เครื่อง, timestamp log / พัชรพล |
+| System | Scene Authoring, gameplay, FPS, เวลา LOS และการซิงค์ (TC-06–08, 10–11) | Sprint 3 (ก.พ.) | Unity Profiler, timestamps, Ground Truth / พัชรพล |
+| Acceptance (UAT) | ทดลองเล่นเทียบแบบเดิม วัดเวลา/เทิร์น การหยุดค้นกติกา ความถี่สื่อสาร และแบบสอบถาม (TC-09, 12) | ปลาย ก.พ | แบบสังเกต แบบสอบถาม 5 ระดับ ตัวจับเวลา / พัชรพลและผู้ทดลองเล่น |
 
 TC-09 ใช้ผู้เล่น 4–5 คนต่อโต๊ะ; TC-12 ใช้ผู้เล่นอย่างน้อย 8 คน
 
