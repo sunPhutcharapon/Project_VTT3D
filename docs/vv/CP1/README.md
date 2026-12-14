@@ -9,7 +9,7 @@
 | [docs/srs/SRS-T14.docx](https://github.com/sunPhutcharapon/Project_VTT3D/blob/main/docs/srs/SRS-T14.docx) | SRS ฉบับแก้ไข Version 1.1 |
 | [docs/srs/SRS-T14.pdf](https://github.com/sunPhutcharapon/Project_VTT3D/blob/main/docs/srs/SRS-T14.pdf) | SRS ฉบับแก้ไข Version 1.1 |
 
-**Tag ของเอกสาร:** `srs-v1.2`
+**Tag ของเอกสาร:** `srs-v1.1`
 
 ### ลิงก์ GitHub Issues
 
@@ -35,11 +35,9 @@
 
 ## 3. สรุปผล
 
-- **SRS ฉบับเดิม:** Version 1.0 (`srs-v1.0`)
-- **SRS ฉบับแก้ไข:** Version 1.1 (`srs-v1.1`)
-- **วันที่แก้ไข:** 13 ธันวาคม 2569
-- **ผู้แก้ไข:** นายพัชรพล สืบทายาท
-- **SRS ฉบับ 1.0 (tag `srs-v1.0`) แก้เป็นฉบับ 1.1 (tag `srs-v1.1`) เมื่อ 8 ธ.ค. 2569
+- SRS ฉบับเดิม: Version 1.0 (`srs-v1.0`)
+- SRS ฉบับแก้ไข: Version 1.1 (`srs-v1.1`)
+- วันที่แก้ไข: 13 ธันวาคม 2569
 - ข้อบกพร่องที่ได้รับ: critical 11 · major 15 · minor 2 · รวม 28
 - แก้แล้ว 28 · ไม่แก้ 0 · ย้ายเป็น TBD 0
 - รอบ AI: AI ชี้ 10 ข้อ ยืนยัน 10 (ตรงกับข้อของทีมผู้ตรวจ 8 · ข้อใหม่ 1 ) ถามเจ้าของระบบ 2 (BRL-01,ส่วน BR/BRL และ RTM )
